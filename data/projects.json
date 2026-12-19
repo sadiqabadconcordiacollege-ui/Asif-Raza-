@@ -1,0 +1,63 @@
+[
+  {
+    "id": "vid_mxuomrcq_430da396652d",
+    "title": "Golden Morning in a Punjab Village",
+    "prompt": "A peaceful short morning vlog in a Punjab village in Pakistan with sunrise over mustard fields, chai in the courtyard, and walking down the lane.",
+    "logline": "A peaceful morning vlog following Tariq as he wakes up to a golden sunrise over mustard fields, enjoys hot chai in his mud-brick courtyard, and walks down the quiet village lane.",
+    "style": "village-life",
+    "targetDurationSec": 24,
+    "resolution": "720p",
+    "aspectRatio": "16:9",
+    "language": "urdu",
+    "voiceGender": "male",
+    "transition": "crossfade",
+    "musicMood": "folk-ambient",
+    "includeSubtitles": true,
+    "characters": [
+      {
+        "name": "Tariq",
+        "role": "Village Vlogger",
+        "appearance": "Mid-30s Pakistani man, warm smile, short trimmed beard, weathered skin, expressive dark eyes.",
+        "wardrobe": "Off-white cotton shalwar kameez with a light brown woolen shawl draped over his shoulders and leather Peshawari chappals."
+      }
+    ],
+    "scenes": [
+      {
+        "id": "sc_mxuomrcq_901d7833f4f3",
+        "title": "Sunrise Over Mustard Fields",
+        "narration": "صبح کا پہلا نور پنجاب کے سرسوں کے کھیتوں پر پڑا تو ہر طرف سنہری سکون اور ٹھنڈی ہوا پھیل گئی۔",
+        "subtitle": "سرسوں کے کھیتوں پر صبح کا سنہری سکون اور ٹھنڈی ہوا۔",
+        "visualPrompt": "Cinematic wide shot of golden sunrise breaking over vast yellow mustard fields in rural Punjab, Pakistan. Light morning mist hovers over the crops as birds fly across the warm orange sky. Tariq stands at the edge of the field in his off-white shalwar kameez and light brown shawl, looking peacefully at the horizon.",
+        "durationSec": 8,
+        "cameraMove": "zoom_in",
+        "mediaType": "backdrop",
+        "backdropId": "village"
+      },
+      {
+        "id": "sc_mxuomrcq_0d15ac5f9837",
+        "title": "Morning Chai in the Courtyard",
+        "narration": "کچے آنگن میں چارپائی پر بیٹھ کر گرم چائے کا ایک گھونٹ، یہی گاؤں کی سادہ اور خوبصورت زندگی کا اصل مزہ ہے۔",
+        "subtitle": "کچے آنگن میں چارپائی پر گرم چائے اور سادہ زندگی۔",
+        "visualPrompt": "Medium shot inside a traditional mud-brick courtyard in Punjab. Soft morning sunlight filters through a neem tree. Tariq sits comfortably on a woven charpai, wearing his off-white shalwar kameez and light brown shawl, holding a steaming clay cup of doodh patti chai and smiling warmly at the camera.",
+        "durationSec": 8,
+        "cameraMove": "pan_right",
+        "mediaType": "backdrop",
+        "backdropId": "village"
+      },
+      {
+        "id": "sc_mxuomrcq_e974d83405f1",
+        "title": "Walking Down the Village Lane",
+        "narration": "چائے کے بعد گاؤں کی خاموش گلیوں میں چہل قدمی کرتے ہوئے پرانے دروازے اور نئے دن کی رونق دل کو چھو لیتی ہے۔",
+        "subtitle": "خاموش گلیوں میں چہل قدمی اور نئے دن کی رونق۔",
+        "visualPrompt": "Tracking shot following Tariq from behind and slightly to the side as he walks calmly down a narrow, sun-dappled mud-brick village lane in Punjab. Traditional wooden doors, brick walls, and morning shadows line the path. He wears his off-white shalwar kameez, light brown shawl, and leather Peshawari chappals.",
+        "durationSec": 8,
+        "cameraMove": "drift",
+        "mediaType": "backdrop",
+        "backdropId": "village"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-19T17:19:45.146Z",
+    "updatedAt": "2026-12-19T17:19:45.147Z"
+  }
+]

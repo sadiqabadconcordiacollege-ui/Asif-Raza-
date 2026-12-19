@@ -1,0 +1,6 @@
+{
+  "name": "ASIF AI VIDEO STUDIO",
+  "description": "AI vlog and multi-scene video production studio created by RAEES ASIF RAZA inDhEr. Write a prompt to generate connected scripts, Urdu/English/Hindi AI voiceovers, subtitles, music beds, and downloadable MP4 videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
